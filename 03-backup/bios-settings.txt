@@ -1,0 +1,28 @@
+Dell Vostro 5566 — BIOS Settings Notes
+========================================
+
+Date checked: _______________
+BIOS version: _______________
+
+Current settings (before changes):
+----------------------------------
+SATA Operation:     _______________
+Secure Boot:        _______________
+Legacy/CSM:         _______________
+VT-d:               _______________
+CFG Lock:           _______________
+Fast Boot:          _______________
+USB Boot:           _______________
+
+Target settings for Hackintosh:
+-------------------------------
+SATA Operation:     AHCI
+Secure Boot:        Disabled
+Legacy/CSM:         Disabled (UEFI only)
+VT-d:               Disabled (or enable + DisableIoMapper in config)
+CFG Lock:           Disabled (if available)
+Fast Boot:          Disabled
+USB Boot:           Enabled
+
+Notes:
+------
